@@ -111,15 +111,45 @@ function HomePage() {
               ))}
             </div>
 
+            {/* Blob frame behind teacher */}
+            <div className="absolute inset-[8%] z-[5] pointer-events-none">
+              <svg viewBox="0 0 200 200" className="w-full h-full animate-float" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="blobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="oklch(0.82 0.14 85)" />
+                    <stop offset="60%" stopColor="oklch(0.68 0.14 75)" />
+                    <stop offset="100%" stopColor="oklch(0.45 0.1 70)" />
+                  </linearGradient>
+                  <linearGradient id="blobRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="oklch(0.9 0.14 85)" stopOpacity="0.9" />
+                    <stop offset="100%" stopColor="oklch(0.55 0.12 70)" stopOpacity="0.3" />
+                  </linearGradient>
+                </defs>
+                <path
+                  fill="url(#blobGrad)"
+                  d="M48.8,-58.6C61.9,-47.4,70.4,-30.7,72.6,-13.4C74.8,4,70.6,22,60.9,35.5C51.1,49,35.7,58,18.7,64.2C1.7,70.4,-16.9,73.8,-32.5,67.7C-48.1,61.6,-60.7,46,-66.6,28.6C-72.4,11.1,-71.6,-8.2,-64.6,-24.4C-57.7,-40.6,-44.6,-53.6,-29.9,-63.5C-15.2,-73.4,1.2,-80.3,16.5,-77.7C31.8,-75,46,-69.7,48.8,-58.6Z"
+                  transform="translate(100 100)"
+                />
+                <path
+                  fill="none"
+                  stroke="url(#blobRing)"
+                  strokeWidth="0.8"
+                  d="M48.8,-58.6C61.9,-47.4,70.4,-30.7,72.6,-13.4C74.8,4,70.6,22,60.9,35.5C51.1,49,35.7,58,18.7,64.2C1.7,70.4,-16.9,73.8,-32.5,67.7C-48.1,61.6,-60.7,46,-66.6,28.6C-72.4,11.1,-71.6,-8.2,-64.6,-24.4C-57.7,-40.6,-44.6,-53.6,-29.9,-63.5C-15.2,-73.4,1.2,-80.3,16.5,-77.7C31.8,-75,46,-69.7,48.8,-58.6Z"
+                  transform="translate(100 100) scale(1.08)"
+                />
+              </svg>
+            </div>
+
             {/* Teacher image */}
             <motion.img
               src={teacherHero.url}
               alt="مستر علي مصطفى"
-              initial={{ y: 30 }}
-              animate={{ y: 0 }}
+              initial={{ y: 30, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 1 }}
-              className="absolute inset-0 m-auto w-[78%] h-[88%] object-contain object-bottom drop-shadow-[0_30px_40px_rgba(0,0,0,0.5)] z-10"
+              className="absolute inset-0 m-auto w-[78%] h-[92%] object-contain object-bottom drop-shadow-[0_30px_40px_rgba(0,0,0,0.55)] z-10"
             />
+
 
             {/* floating badge */}
             <motion.div
