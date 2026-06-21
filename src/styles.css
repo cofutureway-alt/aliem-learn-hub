@@ -84,8 +84,9 @@
 }
 
 @layer utilities {
-  .bg-hero-gradient { background: var(--gradient-hero); }
-  .bg-gold-gradient { background: var(--gradient-gold); }
+  .bg-hero-gradient { background-image: var(--gradient-hero); }
+  .bg-gold-gradient { background-image: var(--gradient-gold); background-color: transparent; }
+
   .text-gold { color: var(--gold); }
   .shadow-gold { box-shadow: var(--shadow-gold); }
   .shadow-navy { box-shadow: var(--shadow-navy); }
