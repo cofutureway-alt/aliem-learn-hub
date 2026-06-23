@@ -32,7 +32,6 @@ const features = [
 const stats = [
   { num: "8000+", label: "طالب وطالبة" },
   { num: "250+", label: "ساعة شرح" },
-  { num: "12+", label: "سنة خبرة" },
   { num: "98%", label: "نسبة نجاح" },
 ];
 
