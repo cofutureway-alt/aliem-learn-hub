@@ -205,7 +205,7 @@ function HomePage() {
         {/* Marquee */}
         <div className="relative border-t border-cream/10 py-5 overflow-hidden" dir="ltr">
           <div className="flex gap-12 whitespace-nowrap animate-marquee w-max">
-            {[...marqueeWords, ...marqueeWords, ...marqueeWords].map((w, i) => (
+            {[...marqueeWords, ...marqueeWords].map((w, i) => (
               <span key={i} className="flex items-center gap-12 text-cream/40 font-display text-lg tracking-widest uppercase">
                 {w}
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald" />
