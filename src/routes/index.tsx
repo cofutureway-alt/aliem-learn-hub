@@ -284,7 +284,7 @@ function HomePage() {
                 <CapIcon className="w-9 h-9 text-emerald" />
                 <div className="leading-tight">
                   <div className="font-extrabold text-sm">معلم خبير</div>
-                  <div className="text-xs text-muted-foreground">+12 سنة تدريس</div>
+                  <div className="text-xs text-muted-foreground">لغة إنجليزية</div>
                 </div>
               </div>
             </div>
