@@ -32,7 +32,6 @@ const features = [
 const stats = [
   { num: "8000+", label: "طالب وطالبة" },
   { num: "250+", label: "ساعة شرح" },
-  { num: "12+", label: "سنة خبرة" },
   { num: "98%", label: "نسبة نجاح" },
 ];
 
@@ -193,7 +192,7 @@ function HomePage() {
           </div>
 
           {/* Stats bar */}
-          <div className="mt-14 lg:mt-20 pt-8 border-t border-cream/10 grid grid-cols-2 lg:grid-cols-4 gap-y-6">
+          <div className="mt-14 lg:mt-20 pt-8 border-t border-cream/10 grid grid-cols-3 gap-y-6">
             {stats.map((s, i) => (
               <div key={s.label} className={`px-2 lg:px-6 ${i !== 0 ? "lg:border-r lg:border-cream/10" : ""}`}>
                 <div className="display-num text-3xl lg:text-4xl font-bold text-emerald-soft">{s.num}</div>
@@ -204,7 +203,7 @@ function HomePage() {
         </div>
 
         {/* Marquee */}
-        <div className="relative border-t border-cream/10 py-5 overflow-hidden">
+        <div className="relative border-t border-cream/10 py-5 overflow-hidden" dir="ltr">
           <div className="flex gap-12 whitespace-nowrap animate-marquee w-max">
             {[...marqueeWords, ...marqueeWords].map((w, i) => (
               <span key={i} className="flex items-center gap-12 text-cream/40 font-display text-lg tracking-widest uppercase">
@@ -285,7 +284,7 @@ function HomePage() {
                 <CapIcon className="w-9 h-9 text-emerald" />
                 <div className="leading-tight">
                   <div className="font-extrabold text-sm">معلم خبير</div>
-                  <div className="text-xs text-muted-foreground">+12 سنة تدريس</div>
+                  <div className="text-xs text-muted-foreground">لغة إنجليزية</div>
                 </div>
               </div>
             </div>
@@ -305,12 +304,12 @@ function HomePage() {
               معلّمك في رحلة إتقان <span className="italic font-display text-emerald">الإنجليزية</span>
             </h2>
             <p className="text-foreground/75 text-base lg:text-lg leading-relaxed mb-8">
-              مستر علي مصطفى معلم لغة إنجليزية متخصص بخبرة تتجاوز اثني عشر عامًا في تدريس مختلف المراحل،
+              مستر علي مصطفى معلم لغة إنجليزية متخصص في تدريس مختلف المراحل،
               ساعد آلاف الطلاب على تجاوز صعوبات اللغة وتحقيق أعلى الدرجات بأسلوب يجمع بين العمق الأكاديمي والمتعة في التعلم.
             </p>
             <ul className="space-y-4 mb-9">
               {[
-                "خبرة طويلة في تدريس الثانوية العامة والمراحل الإعدادية.",
+                "متخصص في تدريس الثانوية العامة والمراحل الإعدادية.",
                 "أسلوب شرح مبتكر يعتمد على التطبيق والتفاعل المستمر.",
                 "مذكرات ومراجعات حصرية تغطّي المنهج بالكامل.",
                 "متابعة فردية ورد على استفسارات الطلاب باستمرار.",

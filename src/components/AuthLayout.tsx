@@ -14,9 +14,9 @@ export function AuthLayout({
   footer: ReactNode;
 }) {
   return (
-    <div className="min-h-screen grid lg:grid-cols-2 bg-background">
-      {/* Right (logo+nav for RTL means visually right) */}
-      <div className="relative bg-navy text-white p-10 lg:p-14 flex flex-col justify-between overflow-hidden order-2 lg:order-1">
+    <div className="min-h-screen lg:grid lg:grid-cols-2 bg-background">
+      {/* Side panel — desktop only */}
+      <div className="hidden lg:flex relative bg-navy text-white p-10 lg:p-14 flex-col justify-between overflow-hidden">
         <div className="absolute inset-0 opacity-[0.07]" style={{ backgroundImage: "linear-gradient(var(--emerald) 1px, transparent 1px), linear-gradient(90deg, var(--emerald) 1px, transparent 1px)", backgroundSize: "60px 60px" }} />
         <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-emerald/30 blur-3xl" />
 
@@ -43,17 +43,34 @@ export function AuthLayout({
         </div>
       </div>
 
-      {/* Left form */}
-      <div className="flex items-center justify-center p-6 lg:p-12 order-1 lg:order-2">
-        <div className="w-full max-w-md">
-          <Link to="/" className="text-sm text-muted-foreground hover:text-emerald inline-flex items-center gap-1 mb-6">
-            <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
-            عودة للرئيسية
+      {/* Form */}
+      <div className="flex flex-col min-h-screen lg:min-h-0 px-5 py-8 lg:p-12">
+        {/* Mobile header */}
+        <div className="lg:hidden flex items-center justify-between mb-8">
+          <Link to="/" className="flex items-center gap-2.5">
+            <img src={logoAsset.url} alt="مستر علي مصطفى" className="h-11 w-11 object-contain bg-navy/5 rounded-xl p-1.5" />
+            <div className="leading-tight">
+              <div className="font-extrabold text-navy text-sm">مستر علي مصطفى</div>
+              <div className="text-[11px] text-emerald font-bold">English Teacher</div>
+            </div>
           </Link>
-          <h1 className="text-3xl font-black text-navy mb-2">{title}</h1>
-          <p className="text-muted-foreground mb-8">{subtitle}</p>
-          {children}
-          <div className="mt-8 text-center text-sm text-muted-foreground">{footer}</div>
+          <Link to="/" className="text-xs text-muted-foreground hover:text-emerald inline-flex items-center gap-1 font-semibold">
+            الرئيسية
+            <svg viewBox="0 0 24 24" className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </Link>
+        </div>
+
+        <div className="flex-1 flex items-center justify-center">
+          <div className="w-full max-w-md">
+            <Link to="/" className="hidden lg:inline-flex text-sm text-muted-foreground hover:text-emerald items-center gap-1 mb-6">
+              <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+              عودة للرئيسية
+            </Link>
+            <h1 className="text-2xl lg:text-3xl font-black text-navy mb-2">{title}</h1>
+            <p className="text-muted-foreground text-sm lg:text-base mb-7">{subtitle}</p>
+            {children}
+            <div className="mt-8 text-center text-sm text-muted-foreground">{footer}</div>
+          </div>
         </div>
       </div>
     </div>
