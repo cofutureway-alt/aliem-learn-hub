@@ -41,11 +41,14 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             ))}
           </nav>
           <div className="flex items-center gap-2">
-            <a href={social.whatsapp} target="_blank" rel="noreferrer"
-              className="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-gradient text-navy-deep font-bold text-sm shadow-gold hover:scale-105 transition-transform">
-              <WhatsAppIcon className="w-4 h-4" />
-              انضم الآن
-            </a>
+            <Link to="/auth/login"
+              className="hidden md:inline-flex items-center px-4 py-2.5 rounded-full text-sm font-bold text-navy hover:text-emerald transition-colors">
+              تسجيل الدخول
+            </Link>
+            <Link to="/auth/signup"
+              className="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald text-white font-bold text-sm hover:bg-emerald-soft transition-colors">
+              إنشاء حساب
+            </Link>
             <button onClick={() => setOpen(v => !v)} className="lg:hidden p-2 rounded-lg bg-muted" aria-label="القائمة">
               <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
                 {open ? <><path d="M6 6l12 12"/><path d="M18 6L6 18"/></> : <><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></>}
