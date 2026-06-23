@@ -61,10 +61,12 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             <div className="px-5 py-3 flex flex-col">
               {navLinks.map(l => (
                 <Link key={l.to} to={l.to} onClick={() => setOpen(false)}
-                  className="py-3 text-base font-semibold text-foreground/80 border-b border-border/50 last:border-0">
+                  className="py-3 text-base font-semibold text-foreground/80 border-b border-border/50">
                   {l.label}
                 </Link>
               ))}
+              <Link to="/auth/login" onClick={() => setOpen(false)} className="py-3 text-base font-bold text-navy border-b border-border/50">تسجيل الدخول</Link>
+              <Link to="/auth/signup" onClick={() => setOpen(false)} className="py-3 text-base font-bold text-emerald">إنشاء حساب</Link>
             </div>
           </nav>
         )}
