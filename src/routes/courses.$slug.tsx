@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteLayout, social } from "@/components/SiteLayout";
 import { WhatsAppIcon } from "@/components/AnimatedIcons";
-import { getCourse, courses } from "@/data/courses";
+import { getCourse, courses, type Course } from "@/data/courses";
 
 export const Route = createFileRoute("/courses/$slug")({
   loader: ({ params }) => {
@@ -35,7 +35,7 @@ export const Route = createFileRoute("/courses/$slug")({
 });
 
 function CourseDetailPage() {
-  const { course } = Route.useLoaderData();
+  const { course } = Route.useLoaderData() as { course: Course };
   const related = courses.filter((c) => c.slug !== course.slug).slice(0, 3);
 
   return (
