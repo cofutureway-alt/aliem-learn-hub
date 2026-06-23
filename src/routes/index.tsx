@@ -192,7 +192,7 @@ function HomePage() {
           </div>
 
           {/* Stats bar */}
-          <div className="mt-14 lg:mt-20 pt-8 border-t border-cream/10 grid grid-cols-2 lg:grid-cols-4 gap-y-6">
+          <div className="mt-14 lg:mt-20 pt-8 border-t border-cream/10 grid grid-cols-3 gap-y-6">
             {stats.map((s, i) => (
               <div key={s.label} className={`px-2 lg:px-6 ${i !== 0 ? "lg:border-r lg:border-cream/10" : ""}`}>
                 <div className="display-num text-3xl lg:text-4xl font-bold text-emerald-soft">{s.num}</div>
