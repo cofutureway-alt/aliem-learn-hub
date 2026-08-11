@@ -17,7 +17,7 @@ export const Route = createFileRoute("/about")({
 
 const values = [
   { Icon: BookIcon, title: "جودة المحتوى", desc: "محتوى تعليمي مدقّق ومنسّق وفق أحدث المناهج." },
-  { Icon: CapIcon, title: "خبرة تربوية", desc: "أكثر من 12 سنة في تدريس اللغة الإنجليزية لكل المراحل." },
+  { Icon: CapIcon, title: "خبرة تربوية", desc: "سنوات من العطاء في تدريس اللغة الإنجليزية لكل المراحل." },
   { Icon: MicIcon, title: "تفاعل مستمر", desc: "قنوات تواصل دائمة للرد على استفسارات الطلاب." },
   { Icon: TrophyIcon, title: "نتائج مثبتة", desc: "آلاف الطلاب حققوا تفوقًا واضحًا في امتحاناتهم." },
 ];
